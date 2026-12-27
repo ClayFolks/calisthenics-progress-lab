@@ -1,0 +1,1113 @@
+{
+ "tracks": [
+  {
+   "id": "push",
+   "name": "Push"
+  },
+  {
+   "id": "pull",
+   "name": "Pull"
+  },
+  {
+   "id": "legs",
+   "name": "Legs"
+  },
+  {
+   "id": "core",
+   "name": "Core"
+  }
+ ],
+ "skills": [
+  {
+   "id": "incline-push-up",
+   "name": "Incline push-up",
+   "track": "push",
+   "level": 1,
+   "row": 1,
+   "needs": [],
+   "standard": {
+    "sets": 3,
+    "target": 15,
+    "unit": "reps"
+   },
+   "equipment": "Bench or bar",
+   "muscles": "Chest, triceps, front delts",
+   "cues": [
+    "Hands just wider than shoulders",
+    "Body straight from head to heels",
+    "Chest touches the edge each rep"
+   ],
+   "fault": "Hips sag before the chest reaches the bench."
+  },
+  {
+   "id": "push-up",
+   "name": "Push-up",
+   "track": "push",
+   "level": 2,
+   "row": 1,
+   "needs": [
+    "incline-push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 15,
+    "unit": "reps"
+   },
+   "equipment": "Floor",
+   "muscles": "Chest, triceps, front delts",
+   "cues": [
+    "Elbows about 45 degrees from the ribs",
+    "Squeeze glutes and brace",
+    "Lock out and push the floor away"
+   ],
+   "fault": "Half reps. Use a target under the chest to keep depth honest."
+  },
+  {
+   "id": "diamond-push-up",
+   "name": "Diamond push-up",
+   "track": "push",
+   "level": 3,
+   "row": 0,
+   "needs": [
+    "push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 12,
+    "unit": "reps"
+   },
+   "equipment": "Floor",
+   "muscles": "Triceps, chest",
+   "cues": [
+    "Hands together under the breastbone",
+    "Elbows track back along the ribs",
+    "Lower under control for two seconds"
+   ],
+   "fault": "Elbows flare out to take load off the triceps."
+  },
+  {
+   "id": "archer-push-up",
+   "name": "Archer push-up",
+   "track": "push",
+   "level": 4,
+   "row": 0,
+   "needs": [
+    "diamond-push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 8,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Chest, triceps, shoulders",
+   "cues": [
+    "Wide hands, bend only the working arm",
+    "Keep the straight arm locked",
+    "Shift the chest toward the working hand"
+   ],
+   "fault": "Both arms bend, which turns it back into a wide push-up."
+  },
+  {
+   "id": "one-arm-push-up",
+   "name": "One-arm push-up",
+   "track": "push",
+   "level": 6,
+   "row": 0,
+   "needs": [
+    "archer-push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 5,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Chest, triceps, obliques",
+   "cues": [
+    "Feet wide, hand under the shoulder",
+    "Screw the hand into the floor",
+    "Keep the shoulders level"
+   ],
+   "fault": "The torso twists open at the bottom."
+  },
+  {
+   "id": "support-hold",
+   "name": "Parallel bar support hold",
+   "track": "push",
+   "level": 2,
+   "row": 2,
+   "needs": [
+    "incline-push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 30,
+    "unit": "seconds"
+   },
+   "equipment": "Parallel bars",
+   "muscles": "Triceps, chest, shoulders",
+   "cues": [
+    "Lock the elbows",
+    "Push the shoulders down, away from the ears",
+    "Keep the ribs tucked"
+   ],
+   "fault": "Shoulders creep up toward the ears."
+  },
+  {
+   "id": "dip",
+   "name": "Parallel bar dip",
+   "track": "push",
+   "level": 3,
+   "row": 2,
+   "needs": [
+    "support-hold",
+    "push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 12,
+    "unit": "reps"
+   },
+   "equipment": "Parallel bars",
+   "muscles": "Chest, triceps, front delts",
+   "cues": [
+    "Lean slightly forward",
+    "Lower until the upper arm is level with the bar",
+    "Finish at full lockout"
+   ],
+   "fault": "Dropping fast into the bottom position."
+  },
+  {
+   "id": "ring-dip",
+   "name": "Ring dip",
+   "track": "push",
+   "level": 5,
+   "row": 2,
+   "needs": [
+    "dip"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 8,
+    "unit": "reps"
+   },
+   "equipment": "Rings",
+   "muscles": "Chest, triceps, stabilizers",
+   "cues": [
+    "Hold the support steady first",
+    "Keep the rings close to the body",
+    "Turn the rings out at the top"
+   ],
+   "fault": "Rings drift wide on the way down."
+  },
+  {
+   "id": "pike-push-up",
+   "name": "Pike push-up",
+   "track": "push",
+   "level": 3,
+   "row": 3,
+   "needs": [
+    "push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 10,
+    "unit": "reps"
+   },
+   "equipment": "Floor",
+   "muscles": "Shoulders, triceps",
+   "cues": [
+    "Hips high, weight over the hands",
+    "Head travels forward of the hands",
+    "Elbows point back"
+   ],
+   "fault": "Hips drop and it becomes a normal push-up."
+  },
+  {
+   "id": "elevated-pike-push-up",
+   "name": "Elevated pike push-up",
+   "track": "push",
+   "level": 4,
+   "row": 3,
+   "needs": [
+    "pike-push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 8,
+    "unit": "reps"
+   },
+   "equipment": "Box or bench",
+   "muscles": "Shoulders, triceps",
+   "cues": [
+    "Feet on a box, hips stacked over shoulders",
+    "Lower the head to form a triangle with the hands",
+    "Press straight up"
+   ],
+   "fault": "The back arches to shorten the range."
+  },
+  {
+   "id": "wall-handstand-hold",
+   "name": "Wall handstand hold",
+   "track": "push",
+   "level": 5,
+   "row": 3,
+   "needs": [
+    "elevated-pike-push-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 45,
+    "unit": "seconds"
+   },
+   "equipment": "Wall",
+   "muscles": "Shoulders, traps, core",
+   "cues": [
+    "Chest faces the wall",
+    "Push tall through the shoulders",
+    "Ribs in, glutes tight"
+   ],
+   "fault": "A banana-shaped back with soft shoulders."
+  },
+  {
+   "id": "wall-handstand-push-up",
+   "name": "Wall handstand push-up",
+   "track": "push",
+   "level": 6,
+   "row": 3,
+   "needs": [
+    "wall-handstand-hold"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 5,
+    "unit": "reps"
+   },
+   "equipment": "Wall, mat",
+   "muscles": "Shoulders, triceps",
+   "cues": [
+    "Head and hands form a triangle",
+    "Lower with control to a mat",
+    "Press back into a tight line"
+   ],
+   "fault": "Dropping onto the head. Raise the mat until the lowering is slow."
+  },
+  {
+   "id": "dead-hang",
+   "name": "Dead hang",
+   "track": "pull",
+   "level": 1,
+   "row": 1,
+   "needs": [],
+   "standard": {
+    "sets": 3,
+    "target": 45,
+    "unit": "seconds"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Grip, lats",
+   "cues": [
+    "Full grip with thumbs around the bar",
+    "Arms straight",
+    "Breathe slowly"
+   ],
+   "fault": "Letting go before the grip is truly tired."
+  },
+  {
+   "id": "scapular-pull-up",
+   "name": "Scapular pull-up",
+   "track": "pull",
+   "level": 2,
+   "row": 1,
+   "needs": [
+    "dead-hang"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 12,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lower traps, lats",
+   "cues": [
+    "Arms stay straight",
+    "Pull the shoulder blades down",
+    "Pause one second at the top"
+   ],
+   "fault": "Bending the elbows to gain height."
+  },
+  {
+   "id": "inverted-row",
+   "name": "Inverted row",
+   "track": "pull",
+   "level": 2,
+   "row": 3,
+   "needs": [],
+   "standard": {
+    "sets": 3,
+    "target": 15,
+    "unit": "reps"
+   },
+   "equipment": "Low bar or rings",
+   "muscles": "Upper back, biceps",
+   "cues": [
+    "Body in one straight line",
+    "Pull the chest to the bar",
+    "Squeeze the shoulder blades together"
+   ],
+   "fault": "Hips drop as the set gets hard."
+  },
+  {
+   "id": "negative-pull-up",
+   "name": "Negative pull-up",
+   "track": "pull",
+   "level": 3,
+   "row": 1,
+   "needs": [
+    "scapular-pull-up",
+    "inverted-row"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 5,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar, box",
+   "muscles": "Lats, biceps",
+   "cues": [
+    "Start with the chin over the bar",
+    "Lower for five full seconds",
+    "Finish at a dead hang"
+   ],
+   "fault": "Falling through the bottom half."
+  },
+  {
+   "id": "chin-up",
+   "name": "Chin-up",
+   "track": "pull",
+   "level": 4,
+   "row": 0,
+   "needs": [
+    "negative-pull-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 8,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, biceps",
+   "cues": [
+    "Palms face you, shoulder width",
+    "Start each rep from a dead hang",
+    "Drive the elbows to the ribs"
+   ],
+   "fault": "Kicking the legs to finish the rep."
+  },
+  {
+   "id": "pull-up",
+   "name": "Pull-up",
+   "track": "pull",
+   "level": 4,
+   "row": 1,
+   "needs": [
+    "negative-pull-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 8,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, upper back, biceps",
+   "cues": [
+    "Palms face away",
+    "Shoulders down before the elbows bend",
+    "Chin clears the bar without craning"
+   ],
+   "fault": "Stopping short of a full hang."
+  },
+  {
+   "id": "chest-to-bar-pull-up",
+   "name": "Chest-to-bar pull-up",
+   "track": "pull",
+   "level": 5,
+   "row": 1,
+   "needs": [
+    "pull-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 6,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, mid back",
+   "cues": [
+    "Pull fast and lean back slightly",
+    "Touch the bar below the collarbone",
+    "Control the way down"
+   ],
+   "fault": "Reaching with the chin instead of the chest."
+  },
+  {
+   "id": "archer-pull-up",
+   "name": "Archer pull-up",
+   "track": "pull",
+   "level": 6,
+   "row": 0,
+   "needs": [
+    "chest-to-bar-pull-up",
+    "chin-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 5,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, biceps",
+   "cues": [
+    "Wide grip",
+    "Pull to one hand, other arm straight",
+    "Alternate sides"
+   ],
+   "fault": "The straight arm does half the work."
+  },
+  {
+   "id": "muscle-up",
+   "name": "Bar muscle-up",
+   "track": "pull",
+   "level": 6,
+   "row": 1,
+   "needs": [
+    "chest-to-bar-pull-up",
+    "dip"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 3,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, chest, triceps",
+   "cues": [
+    "Pull the bar to the lower chest",
+    "Turn the wrists over early",
+    "Lean forward and press out"
+   ],
+   "fault": "One elbow comes over the bar before the other."
+  },
+  {
+   "id": "tuck-front-lever",
+   "name": "Tuck front lever",
+   "track": "pull",
+   "level": 4,
+   "row": 3,
+   "needs": [
+    "inverted-row",
+    "scapular-pull-up"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 20,
+    "unit": "seconds"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, core",
+   "cues": [
+    "Arms locked",
+    "Knees tight to the chest",
+    "Hips level with the shoulders"
+   ],
+   "fault": "Hips sink below the shoulders."
+  },
+  {
+   "id": "advanced-tuck-front-lever",
+   "name": "Advanced tuck front lever",
+   "track": "pull",
+   "level": 5,
+   "row": 3,
+   "needs": [
+    "tuck-front-lever"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 15,
+    "unit": "seconds"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, core",
+   "cues": [
+    "Flat back",
+    "Hips open to 90 degrees",
+    "Push the bar toward the hips"
+   ],
+   "fault": "The lower back rounds to make it easier."
+  },
+  {
+   "id": "straddle-front-lever",
+   "name": "Straddle front lever",
+   "track": "pull",
+   "level": 7,
+   "row": 3,
+   "needs": [
+    "advanced-tuck-front-lever"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 8,
+    "unit": "seconds"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Lats, core, glutes",
+   "cues": [
+    "Legs wide and locked",
+    "Squeeze the glutes",
+    "Keep the body level"
+   ],
+   "fault": "Arms bend as the hold runs out."
+  },
+  {
+   "id": "squat",
+   "name": "Bodyweight squat",
+   "track": "legs",
+   "level": 1,
+   "row": 1,
+   "needs": [],
+   "standard": {
+    "sets": 3,
+    "target": 25,
+    "unit": "reps"
+   },
+   "equipment": "Floor",
+   "muscles": "Quads, glutes",
+   "cues": [
+    "Feet shoulder width",
+    "Knees follow the toes",
+    "Hip crease below the knee"
+   ],
+   "fault": "Heels lift at the bottom."
+  },
+  {
+   "id": "split-squat",
+   "name": "Split squat",
+   "track": "legs",
+   "level": 2,
+   "row": 1,
+   "needs": [
+    "squat"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 12,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Quads, glutes",
+   "cues": [
+    "Long stance, torso upright",
+    "Back knee taps the floor",
+    "Drive through the front heel"
+   ],
+   "fault": "Pushing off the back foot."
+  },
+  {
+   "id": "bulgarian-split-squat",
+   "name": "Bulgarian split squat",
+   "track": "legs",
+   "level": 3,
+   "row": 1,
+   "needs": [
+    "split-squat"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 12,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Bench",
+   "muscles": "Quads, glutes",
+   "cues": [
+    "Rear foot on a bench",
+    "Lower straight down",
+    "Front foot stays flat"
+   ],
+   "fault": "The front knee collapses inward."
+  },
+  {
+   "id": "shrimp-squat",
+   "name": "Shrimp squat",
+   "track": "legs",
+   "level": 5,
+   "row": 1,
+   "needs": [
+    "bulgarian-split-squat"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 6,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Quads, glutes",
+   "cues": [
+    "Hold the rear foot behind you",
+    "Lower until the knee touches softly",
+    "Stand without bouncing"
+   ],
+   "fault": "Falling onto the knee."
+  },
+  {
+   "id": "cossack-squat",
+   "name": "Cossack squat",
+   "track": "legs",
+   "level": 3,
+   "row": 0,
+   "needs": [
+    "squat"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 10,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Adductors, quads",
+   "cues": [
+    "Wide stance",
+    "Sit over one heel",
+    "Other leg straight, toes up"
+   ],
+   "fault": "The working heel lifts."
+  },
+  {
+   "id": "pistol-squat",
+   "name": "Pistol squat",
+   "track": "legs",
+   "level": 6,
+   "row": 0,
+   "needs": [
+    "shrimp-squat",
+    "cossack-squat"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 5,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Quads, glutes, balance",
+   "cues": [
+    "Free leg straight in front",
+    "Reach the arms forward",
+    "Stand up without momentum"
+   ],
+   "fault": "The lower back rounds hard at the bottom."
+  },
+  {
+   "id": "single-leg-calf-raise",
+   "name": "Single-leg calf raise",
+   "track": "legs",
+   "level": 2,
+   "row": 2,
+   "needs": [
+    "squat"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 20,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Step",
+   "muscles": "Calves",
+   "cues": [
+    "Full stretch at the bottom",
+    "Pause at the top",
+    "Keep the knee straight"
+   ],
+   "fault": "Bouncing through short reps."
+  },
+  {
+   "id": "glute-bridge",
+   "name": "Glute bridge",
+   "track": "legs",
+   "level": 1,
+   "row": 3,
+   "needs": [],
+   "standard": {
+    "sets": 3,
+    "target": 20,
+    "unit": "reps"
+   },
+   "equipment": "Floor",
+   "muscles": "Glutes, hamstrings",
+   "cues": [
+    "Heels close to the hips",
+    "Tuck the pelvis first",
+    "Lock the hips at the top"
+   ],
+   "fault": "Arching the lower back in place of the hips."
+  },
+  {
+   "id": "single-leg-bridge",
+   "name": "Single-leg glute bridge",
+   "track": "legs",
+   "level": 2,
+   "row": 3,
+   "needs": [
+    "glute-bridge"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 12,
+    "unit": "reps"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Glutes, hamstrings",
+   "cues": [
+    "Keep the hips level",
+    "Drive through the heel",
+    "Pause at the top"
+   ],
+   "fault": "The free side drops."
+  },
+  {
+   "id": "sliding-leg-curl",
+   "name": "Sliding leg curl",
+   "track": "legs",
+   "level": 3,
+   "row": 3,
+   "needs": [
+    "single-leg-bridge"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 10,
+    "unit": "reps"
+   },
+   "equipment": "Towel or sliders",
+   "muscles": "Hamstrings, glutes",
+   "cues": [
+    "Hips stay high all the way",
+    "Slide out slowly",
+    "Pull the heels back under you"
+   ],
+   "fault": "Hips fold as the legs extend."
+  },
+  {
+   "id": "nordic-negative",
+   "name": "Nordic curl negative",
+   "track": "legs",
+   "level": 4,
+   "row": 3,
+   "needs": [
+    "sliding-leg-curl"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 6,
+    "unit": "reps"
+   },
+   "equipment": "Foot anchor",
+   "muscles": "Hamstrings",
+   "cues": [
+    "Straight line from knee to head",
+    "Lower as slowly as you can",
+    "Catch yourself with the hands"
+   ],
+   "fault": "Bending at the hips to escape the load."
+  },
+  {
+   "id": "nordic-curl",
+   "name": "Nordic curl",
+   "track": "legs",
+   "level": 6,
+   "row": 3,
+   "needs": [
+    "nordic-negative"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 5,
+    "unit": "reps"
+   },
+   "equipment": "Foot anchor",
+   "muscles": "Hamstrings",
+   "cues": [
+    "Control the full lowering",
+    "Touch and return without a push",
+    "Keep the hips open"
+   ],
+   "fault": "Using a big hand push on every rep."
+  },
+  {
+   "id": "plank",
+   "name": "Front plank",
+   "track": "core",
+   "level": 1,
+   "row": 1,
+   "needs": [],
+   "standard": {
+    "sets": 3,
+    "target": 60,
+    "unit": "seconds"
+   },
+   "equipment": "Floor",
+   "muscles": "Abs, glutes",
+   "cues": [
+    "Elbows under shoulders",
+    "Tuck the pelvis",
+    "Pull the elbows toward the toes"
+   ],
+   "fault": "Hips sag and the lower back takes over."
+  },
+  {
+   "id": "hollow-hold",
+   "name": "Hollow body hold",
+   "track": "core",
+   "level": 2,
+   "row": 1,
+   "needs": [
+    "plank"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 45,
+    "unit": "seconds"
+   },
+   "equipment": "Floor",
+   "muscles": "Abs, hip flexors",
+   "cues": [
+    "Lower back pressed to the floor",
+    "Shoulders and legs off the ground",
+    "Arms by the ears when ready"
+   ],
+   "fault": "A gap opens under the lower back."
+  },
+  {
+   "id": "side-plank",
+   "name": "Side plank",
+   "track": "core",
+   "level": 2,
+   "row": 0,
+   "needs": [
+    "plank"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 45,
+    "unit": "seconds"
+   },
+   "perSide": true,
+   "equipment": "Floor",
+   "muscles": "Obliques, hips",
+   "cues": [
+    "Elbow under the shoulder",
+    "Hips high",
+    "Body in one line"
+   ],
+   "fault": "Rolling the top shoulder forward."
+  },
+  {
+   "id": "ab-wheel",
+   "name": "Kneeling ab wheel rollout",
+   "track": "core",
+   "level": 4,
+   "row": 0,
+   "needs": [
+    "hollow-hold",
+    "side-plank"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 10,
+    "unit": "reps"
+   },
+   "equipment": "Ab wheel",
+   "muscles": "Abs, lats",
+   "cues": [
+    "Tuck the pelvis before you roll",
+    "Go only as far as you stay hollow",
+    "Pull back with the abs"
+   ],
+   "fault": "The lower back arches at full reach."
+  },
+  {
+   "id": "dragon-flag-negative",
+   "name": "Dragon flag negative",
+   "track": "core",
+   "level": 6,
+   "row": 0,
+   "needs": [
+    "ab-wheel",
+    "lying-leg-raise"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 5,
+    "unit": "reps"
+   },
+   "equipment": "Bench",
+   "muscles": "Abs, lats",
+   "cues": [
+    "Grip the bench behind the head",
+    "Stay straight from shoulders to feet",
+    "Lower for four seconds"
+   ],
+   "fault": "Hips bend before the legs come down."
+  },
+  {
+   "id": "lying-leg-raise",
+   "name": "Lying leg raise",
+   "track": "core",
+   "level": 3,
+   "row": 1,
+   "needs": [
+    "hollow-hold"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 15,
+    "unit": "reps"
+   },
+   "equipment": "Floor",
+   "muscles": "Abs, hip flexors",
+   "cues": [
+    "Lower back stays on the floor",
+    "Legs straight",
+    "Stop just above the ground"
+   ],
+   "fault": "The back arches near the floor."
+  },
+  {
+   "id": "hanging-knee-raise",
+   "name": "Hanging knee raise",
+   "track": "core",
+   "level": 3,
+   "row": 2,
+   "needs": [
+    "hollow-hold",
+    "dead-hang"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 12,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Abs, grip",
+   "cues": [
+    "Start from an active hang",
+    "Curl the pelvis up",
+    "Lower without swinging"
+   ],
+   "fault": "Swinging to start each rep."
+  },
+  {
+   "id": "hanging-leg-raise",
+   "name": "Hanging leg raise",
+   "track": "core",
+   "level": 5,
+   "row": 2,
+   "needs": [
+    "hanging-knee-raise",
+    "lying-leg-raise"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 10,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Abs, hip flexors",
+   "cues": [
+    "Legs straight",
+    "Raise to at least hip height",
+    "Pause, then lower slowly"
+   ],
+   "fault": "Leaning far back to lift the legs."
+  },
+  {
+   "id": "toes-to-bar",
+   "name": "Strict toes-to-bar",
+   "track": "core",
+   "level": 6,
+   "row": 2,
+   "needs": [
+    "hanging-leg-raise"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 8,
+    "unit": "reps"
+   },
+   "equipment": "Pull-up bar",
+   "muscles": "Abs, lats",
+   "cues": [
+    "Press the bar down",
+    "Fold at the hips and curl the spine",
+    "No kip"
+   ],
+   "fault": "Bending the knees near the top."
+  },
+  {
+   "id": "tuck-l-sit",
+   "name": "Tuck L-sit",
+   "track": "core",
+   "level": 3,
+   "row": 3,
+   "needs": [
+    "support-hold",
+    "plank"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 20,
+    "unit": "seconds"
+   },
+   "equipment": "Parallettes or bars",
+   "muscles": "Abs, triceps",
+   "cues": [
+    "Arms locked, shoulders down",
+    "Knees at hip height",
+    "Point the toes"
+   ],
+   "fault": "Shoulders shrug up."
+  },
+  {
+   "id": "l-sit",
+   "name": "L-sit",
+   "track": "core",
+   "level": 5,
+   "row": 3,
+   "needs": [
+    "tuck-l-sit"
+   ],
+   "standard": {
+    "sets": 3,
+    "target": 15,
+    "unit": "seconds"
+   },
+   "equipment": "Parallettes or bars",
+   "muscles": "Abs, hip flexors, quads",
+   "cues": [
+    "Knees locked",
+    "Heels at hip height",
+    "Push tall through the hands"
+   ],
+   "fault": "The feet sink as time runs out."
+  }
+ ]
+}
