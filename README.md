@@ -82,6 +82,9 @@ npm start
 
 The free preview includes the full skill map with cues, targets and logging for the Push track, the rest timer, and JSON backup. Pro unlocks logging and planning for pull, legs and core, two exercises per track, weekly volume, balance and records, the hold stopwatch, and CSV and report export.
 
+- [Calisthenics Progression Lab Pro Unlock, $4.99 on Payhip](https://payhip.com/b/YLPIU)
+- [Calisthenics Progression Lab Pro Unlock, $4.99 on Ko-fi](https://ko-fi.com/s/15e257177e)
+- [ClayFolks Bundle 3 — 9 Pro Apps & Kits, $24.99 on Payhip](https://payhip.com/b/kYZSI) or [$24.99 on Ko-fi](https://ko-fi.com/s/345e9e7b12): includes Calisthenics Progression Lab Pro
 - [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94): unlocks Pro here and in the other ClayFolks Pro apps
 
 To activate, click **Unlock Pro** in the app and paste your license key. The key is checked on your device.
