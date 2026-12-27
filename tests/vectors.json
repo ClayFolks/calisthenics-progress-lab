@@ -1,0 +1,1848 @@
+{
+ "date": "2026-12-27",
+ "log": [
+  {
+   "id": "s0",
+   "date": "2026-11-02",
+   "skill": "negative-pull-up",
+   "sets": [
+    3,
+    3,
+    2
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1",
+   "date": "2026-11-03",
+   "skill": "diamond-push-up",
+   "sets": [
+    7,
+    6,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2",
+   "date": "2026-11-03",
+   "skill": "hollow-hold",
+   "sets": [
+    25,
+    20,
+    20
+   ],
+   "note": ""
+  },
+  {
+   "id": "s3",
+   "date": "2026-11-03",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    7,
+    7,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4",
+   "date": "2026-11-05",
+   "skill": "dip",
+   "sets": [
+    6,
+    5,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s5",
+   "date": "2026-11-05",
+   "skill": "negative-pull-up",
+   "sets": [
+    4,
+    3,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": "s6",
+   "date": "2026-11-05",
+   "skill": "sliding-leg-curl",
+   "sets": [
+    5,
+    5,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7",
+   "date": "2026-11-07",
+   "skill": "diamond-push-up",
+   "sets": [
+    7,
+    6,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s8",
+   "date": "2026-11-07",
+   "skill": "pike-push-up",
+   "sets": [
+    6,
+    5,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9",
+   "date": "2026-11-07",
+   "skill": "hollow-hold",
+   "sets": [
+    30,
+    25,
+    25
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10",
+   "date": "2026-11-09",
+   "skill": "dip",
+   "sets": [
+    6,
+    6,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s11",
+   "date": "2026-11-09",
+   "skill": "single-leg-calf-raise",
+   "sets": [
+    12,
+    12,
+    11
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12",
+   "date": "2026-11-10",
+   "skill": "negative-pull-up",
+   "sets": [
+    4,
+    4,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": "s13",
+   "date": "2026-11-10",
+   "skill": "diamond-push-up",
+   "sets": [
+    8,
+    7,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s14",
+   "date": "2026-11-10",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    8,
+    7,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15",
+   "date": "2026-11-12",
+   "skill": "dip",
+   "sets": [
+    7,
+    6,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16",
+   "date": "2026-11-12",
+   "skill": "sliding-leg-curl",
+   "sets": [
+    6,
+    5,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s17",
+   "date": "2026-11-12",
+   "skill": "hollow-hold",
+   "sets": [
+    35,
+    30,
+    25
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18",
+   "date": "2026-11-14",
+   "skill": "pike-push-up",
+   "sets": [
+    7,
+    6,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19",
+   "date": "2026-11-14",
+   "skill": "negative-pull-up",
+   "sets": [
+    5,
+    4,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20",
+   "date": "2026-11-14",
+   "skill": "diamond-push-up",
+   "sets": [
+    9,
+    8,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21",
+   "date": "2026-11-17",
+   "skill": "dip",
+   "sets": [
+    7,
+    7,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22",
+   "date": "2026-11-17",
+   "skill": "negative-pull-up",
+   "sets": [
+    5,
+    5,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23",
+   "date": "2026-11-17",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    8,
+    8,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24",
+   "date": "2026-11-17",
+   "skill": "hollow-hold",
+   "sets": [
+    40,
+    35,
+    30
+   ],
+   "note": ""
+  },
+  {
+   "id": "s25",
+   "date": "2026-11-19",
+   "skill": "diamond-push-up",
+   "sets": [
+    10,
+    9,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "s26",
+   "date": "2026-11-19",
+   "skill": "sliding-leg-curl",
+   "sets": [
+    7,
+    6,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s27",
+   "date": "2026-11-21",
+   "skill": "dip",
+   "sets": [
+    8,
+    7,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s28",
+   "date": "2026-11-21",
+   "skill": "pike-push-up",
+   "sets": [
+    7,
+    7,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s29",
+   "date": "2026-11-21",
+   "skill": "pull-up",
+   "sets": [
+    3,
+    2,
+    2
+   ],
+   "note": ""
+  },
+  {
+   "id": "s30",
+   "date": "2026-11-23",
+   "skill": "diamond-push-up",
+   "sets": [
+    11,
+    10,
+    10
+   ],
+   "note": ""
+  },
+  {
+   "id": "s31",
+   "date": "2026-11-23",
+   "skill": "single-leg-calf-raise",
+   "sets": [
+    14,
+    13,
+    13
+   ],
+   "note": ""
+  },
+  {
+   "id": "s32",
+   "date": "2026-11-23",
+   "skill": "hollow-hold",
+   "sets": [
+    45,
+    40,
+    40
+   ],
+   "note": ""
+  },
+  {
+   "id": "s33",
+   "date": "2026-11-24",
+   "skill": "chin-up",
+   "sets": [
+    4,
+    4,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": "s34",
+   "date": "2026-11-24",
+   "skill": "dip",
+   "sets": [
+    8,
+    8,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s35",
+   "date": "2026-11-24",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    9,
+    9,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s36",
+   "date": "2026-11-26",
+   "skill": "pull-up",
+   "sets": [
+    3,
+    3,
+    2
+   ],
+   "note": ""
+  },
+  {
+   "id": "s37",
+   "date": "2026-11-26",
+   "skill": "side-plank",
+   "sets": [
+    25,
+    25,
+    20
+   ],
+   "note": ""
+  },
+  {
+   "id": "s38",
+   "date": "2026-11-26",
+   "skill": "diamond-push-up",
+   "sets": [
+    12,
+    11,
+    10
+   ],
+   "note": ""
+  },
+  {
+   "id": "s39",
+   "date": "2026-11-26",
+   "skill": "tuck-front-lever",
+   "sets": [
+    8,
+    7,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s40",
+   "date": "2026-11-26",
+   "skill": "sliding-leg-curl",
+   "sets": [
+    7,
+    7,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s41",
+   "date": "2026-11-28",
+   "skill": "pike-push-up",
+   "sets": [
+    8,
+    7,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s42",
+   "date": "2026-11-28",
+   "skill": "hollow-hold",
+   "sets": [
+    48,
+    45,
+    45
+   ],
+   "note": ""
+  },
+  {
+   "id": "s43",
+   "date": "2026-11-28",
+   "skill": "dip",
+   "sets": [
+    9,
+    8,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s44",
+   "date": "2026-11-30",
+   "skill": "pull-up",
+   "sets": [
+    4,
+    3,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": "s45",
+   "date": "2026-12-01",
+   "skill": "chin-up",
+   "sets": [
+    5,
+    4,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s46",
+   "date": "2026-12-01",
+   "skill": "diamond-push-up",
+   "sets": [
+    12,
+    12,
+    11
+   ],
+   "note": ""
+  },
+  {
+   "id": "s47",
+   "date": "2026-12-01",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    10,
+    9,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "s48",
+   "date": "2026-12-03",
+   "skill": "dip",
+   "sets": [
+    9,
+    8,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s49",
+   "date": "2026-12-03",
+   "skill": "pull-up",
+   "sets": [
+    4,
+    4,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": "s50",
+   "date": "2026-12-03",
+   "skill": "tuck-front-lever",
+   "sets": [
+    10,
+    8,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s51",
+   "date": "2026-12-03",
+   "skill": "sliding-leg-curl",
+   "sets": [
+    8,
+    8,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s52",
+   "date": "2026-12-05",
+   "skill": "pike-push-up",
+   "sets": [
+    8,
+    8,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s53",
+   "date": "2026-12-05",
+   "skill": "hanging-knee-raise",
+   "sets": [
+    7,
+    6,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s54",
+   "date": "2026-12-05",
+   "skill": "diamond-push-up",
+   "sets": [
+    12,
+    12,
+    12
+   ],
+   "note": ""
+  },
+  {
+   "id": "s55",
+   "date": "2026-12-05",
+   "skill": "side-plank",
+   "sets": [
+    30,
+    30,
+    25
+   ],
+   "note": ""
+  },
+  {
+   "id": "s56",
+   "date": "2026-12-07",
+   "skill": "dip",
+   "sets": [
+    9,
+    9,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s57",
+   "date": "2026-12-07",
+   "skill": "single-leg-calf-raise",
+   "sets": [
+    16,
+    15,
+    14
+   ],
+   "note": ""
+  },
+  {
+   "id": "s58",
+   "date": "2026-12-07",
+   "skill": "tuck-l-sit",
+   "sets": [
+    9,
+    8,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s59",
+   "date": "2026-12-08",
+   "skill": "pull-up",
+   "sets": [
+    5,
+    4,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": "s60",
+   "date": "2026-12-08",
+   "skill": "chin-up",
+   "sets": [
+    5,
+    5,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s61",
+   "date": "2026-12-08",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    10,
+    10,
+    10
+   ],
+   "note": ""
+  },
+  {
+   "id": "s62",
+   "date": "2026-12-10",
+   "skill": "diamond-push-up",
+   "sets": [
+    13,
+    12,
+    12
+   ],
+   "note": ""
+  },
+  {
+   "id": "s63",
+   "date": "2026-12-10",
+   "skill": "hanging-knee-raise",
+   "sets": [
+    8,
+    7,
+    6
+   ],
+   "note": ""
+  },
+  {
+   "id": "s64",
+   "date": "2026-12-10",
+   "skill": "dip",
+   "sets": [
+    10,
+    9,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s65",
+   "date": "2026-12-10",
+   "skill": "tuck-front-lever",
+   "sets": [
+    12,
+    10,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "s66",
+   "date": "2026-12-10",
+   "skill": "sliding-leg-curl",
+   "sets": [
+    9,
+    8,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s67",
+   "date": "2026-12-12",
+   "skill": "pike-push-up",
+   "sets": [
+    9,
+    8,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s68",
+   "date": "2026-12-12",
+   "skill": "pull-up",
+   "sets": [
+    5,
+    4,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s69",
+   "date": "2026-12-12",
+   "skill": "tuck-l-sit",
+   "sets": [
+    11,
+    9,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s70",
+   "date": "2026-12-14",
+   "skill": "archer-push-up",
+   "sets": [
+    5,
+    4,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s71",
+   "date": "2026-12-15",
+   "skill": "dip",
+   "sets": [
+    10,
+    9,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "s72",
+   "date": "2026-12-15",
+   "skill": "chin-up",
+   "sets": [
+    6,
+    5,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s73",
+   "date": "2026-12-15",
+   "skill": "hanging-knee-raise",
+   "sets": [
+    9,
+    8,
+    7
+   ],
+   "note": ""
+  },
+  {
+   "id": "s74",
+   "date": "2026-12-15",
+   "skill": "pull-up",
+   "sets": [
+    5,
+    4,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s75",
+   "date": "2026-12-15",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    11,
+    11,
+    10
+   ],
+   "note": ""
+  },
+  {
+   "id": "s76",
+   "date": "2026-12-15",
+   "skill": "side-plank",
+   "sets": [
+    35,
+    35,
+    30
+   ],
+   "note": ""
+  },
+  {
+   "id": "s77",
+   "date": "2026-12-17",
+   "skill": "archer-push-up",
+   "sets": [
+    5,
+    5,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s78",
+   "date": "2026-12-17",
+   "skill": "tuck-front-lever",
+   "sets": [
+    13,
+    12,
+    10
+   ],
+   "note": ""
+  },
+  {
+   "id": "s79",
+   "date": "2026-12-17",
+   "skill": "sliding-leg-curl",
+   "sets": [
+    10,
+    9,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s80",
+   "date": "2026-12-19",
+   "skill": "dip",
+   "sets": [
+    10,
+    10,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "s81",
+   "date": "2026-12-19",
+   "skill": "pike-push-up",
+   "sets": [
+    9,
+    9,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s82",
+   "date": "2026-12-19",
+   "skill": "tuck-l-sit",
+   "sets": [
+    12,
+    11,
+    10
+   ],
+   "note": ""
+  },
+  {
+   "id": "s83",
+   "date": "2026-12-19",
+   "skill": "pull-up",
+   "sets": [
+    5,
+    4,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s84",
+   "date": "2026-12-19",
+   "skill": "hanging-knee-raise",
+   "sets": [
+    10,
+    9,
+    8
+   ],
+   "note": ""
+  },
+  {
+   "id": "s85",
+   "date": "2026-12-21",
+   "skill": "single-leg-calf-raise",
+   "sets": [
+    18,
+    17,
+    16
+   ],
+   "note": ""
+  },
+  {
+   "id": "s86",
+   "date": "2026-12-22",
+   "skill": "archer-push-up",
+   "sets": [
+    6,
+    5,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s87",
+   "date": "2026-12-22",
+   "skill": "chin-up",
+   "sets": [
+    7,
+    6,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": "s88",
+   "date": "2026-12-22",
+   "skill": "dip",
+   "sets": [
+    11,
+    10,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "s89",
+   "date": "2026-12-22",
+   "skill": "bulgarian-split-squat",
+   "sets": [
+    12,
+    11,
+    11
+   ],
+   "note": ""
+  },
+  {
+   "id": "s90",
+   "date": "2026-12-24",
+   "skill": "pull-up",
+   "sets": [
+    5,
+    4,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": "s91",
+   "date": "2026-12-24",
+   "skill": "hanging-knee-raise",
+   "sets": [
+    11,
+    10,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "s92",
+   "date": "2026-12-24",
+   "skill": "tuck-l-sit",
+   "sets": [
+    14,
+    12,
+    11
+   ],
+   "note": ""
+  },
+  {
+   "id": "x1",
+   "date": "2026-12-26",
+   "skill": "squat",
+   "sets": [
+    25,
+    20
+   ],
+   "note": ""
+  },
+  {
+   "id": "x2",
+   "date": "2026-12-27",
+   "skill": "glute-bridge",
+   "sets": [
+    20,
+    5,
+    20,
+    20,
+    9
+   ],
+   "note": ""
+  },
+  {
+   "id": "x3",
+   "date": "2026-12-27",
+   "skill": "l-sit",
+   "sets": [
+    3
+   ],
+   "note": ""
+  }
+ ],
+ "targets": {
+  "incline-push-up": {
+   "kind": "start",
+   "sets": [
+    8,
+    8,
+    8
+   ]
+  },
+  "push-up": {
+   "kind": "start",
+   "sets": [
+    8,
+    8,
+    8
+   ]
+  },
+  "diamond-push-up": {
+   "kind": "advance",
+   "sets": [
+    12,
+    12,
+    12
+   ]
+  },
+  "archer-push-up": {
+   "kind": "build",
+   "sets": [
+    6,
+    6,
+    6
+   ]
+  },
+  "one-arm-push-up": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "support-hold": {
+   "kind": "start",
+   "sets": [
+    15,
+    15,
+    15
+   ]
+  },
+  "dip": {
+   "kind": "build",
+   "sets": [
+    11,
+    11,
+    10
+   ]
+  },
+  "ring-dip": {
+   "kind": "start",
+   "sets": [
+    4,
+    4,
+    4
+   ]
+  },
+  "pike-push-up": {
+   "kind": "build",
+   "sets": [
+    10,
+    9,
+    9
+   ]
+  },
+  "elevated-pike-push-up": {
+   "kind": "start",
+   "sets": [
+    4,
+    4,
+    4
+   ]
+  },
+  "wall-handstand-hold": {
+   "kind": "start",
+   "sets": [
+    23,
+    23,
+    23
+   ]
+  },
+  "wall-handstand-push-up": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "dead-hang": {
+   "kind": "start",
+   "sets": [
+    23,
+    23,
+    23
+   ]
+  },
+  "scapular-pull-up": {
+   "kind": "start",
+   "sets": [
+    6,
+    6,
+    6
+   ]
+  },
+  "inverted-row": {
+   "kind": "start",
+   "sets": [
+    8,
+    8,
+    8
+   ]
+  },
+  "negative-pull-up": {
+   "kind": "advance",
+   "sets": [
+    5,
+    5,
+    5
+   ]
+  },
+  "chin-up": {
+   "kind": "build",
+   "sets": [
+    7,
+    7,
+    6
+   ]
+  },
+  "pull-up": {
+   "kind": "deload",
+   "sets": [
+    4,
+    3,
+    3
+   ]
+  },
+  "chest-to-bar-pull-up": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "archer-pull-up": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "muscle-up": {
+   "kind": "start",
+   "sets": [
+    2,
+    2,
+    2
+   ]
+  },
+  "tuck-front-lever": {
+   "kind": "build",
+   "sets": [
+    16,
+    15,
+    13
+   ]
+  },
+  "advanced-tuck-front-lever": {
+   "kind": "start",
+   "sets": [
+    8,
+    8,
+    8
+   ]
+  },
+  "straddle-front-lever": {
+   "kind": "start",
+   "sets": [
+    4,
+    4,
+    4
+   ]
+  },
+  "squat": {
+   "kind": "build",
+   "sets": [
+    25,
+    20,
+    18
+   ]
+  },
+  "split-squat": {
+   "kind": "start",
+   "sets": [
+    6,
+    6,
+    6
+   ]
+  },
+  "bulgarian-split-squat": {
+   "kind": "build",
+   "sets": [
+    12,
+    12,
+    12
+   ]
+  },
+  "shrimp-squat": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "cossack-squat": {
+   "kind": "start",
+   "sets": [
+    5,
+    5,
+    5
+   ]
+  },
+  "pistol-squat": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "single-leg-calf-raise": {
+   "kind": "build",
+   "sets": [
+    18,
+    18,
+    17
+   ]
+  },
+  "glute-bridge": {
+   "kind": "advance",
+   "sets": [
+    20,
+    20,
+    20
+   ]
+  },
+  "single-leg-bridge": {
+   "kind": "start",
+   "sets": [
+    6,
+    6,
+    6
+   ]
+  },
+  "sliding-leg-curl": {
+   "kind": "build",
+   "sets": [
+    10,
+    10,
+    9
+   ]
+  },
+  "nordic-negative": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "nordic-curl": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "plank": {
+   "kind": "start",
+   "sets": [
+    30,
+    30,
+    30
+   ]
+  },
+  "hollow-hold": {
+   "kind": "advance",
+   "sets": [
+    45,
+    45,
+    45
+   ]
+  },
+  "side-plank": {
+   "kind": "build",
+   "sets": [
+    38,
+    36,
+    35
+   ]
+  },
+  "ab-wheel": {
+   "kind": "start",
+   "sets": [
+    5,
+    5,
+    5
+   ]
+  },
+  "dragon-flag-negative": {
+   "kind": "start",
+   "sets": [
+    3,
+    3,
+    3
+   ]
+  },
+  "lying-leg-raise": {
+   "kind": "start",
+   "sets": [
+    8,
+    8,
+    8
+   ]
+  },
+  "hanging-knee-raise": {
+   "kind": "build",
+   "sets": [
+    11,
+    11,
+    10
+   ]
+  },
+  "hanging-leg-raise": {
+   "kind": "start",
+   "sets": [
+    5,
+    5,
+    5
+   ]
+  },
+  "toes-to-bar": {
+   "kind": "start",
+   "sets": [
+    4,
+    4,
+    4
+   ]
+  },
+  "tuck-l-sit": {
+   "kind": "build",
+   "sets": [
+    17,
+    15,
+    14
+   ]
+  },
+  "l-sit": {
+   "kind": "build",
+   "sets": [
+    6,
+    6,
+    6
+   ]
+  }
+ },
+ "completion": {
+  "s0": 0.5333,
+  "s1": 0.5278,
+  "s2": 0.4815,
+  "s3": 0.5556,
+  "s4": 0.4444,
+  "s5": 0.6667,
+  "s6": 0.4667,
+  "s7": 0.5278,
+  "s8": 0.5333,
+  "s9": 0.5926,
+  "s10": 0.4722,
+  "s11": 0.5833,
+  "s12": 0.7333,
+  "s13": 0.6111,
+  "s14": 0.6111,
+  "s15": 0.5278,
+  "s16": 0.5333,
+  "s17": 0.6667,
+  "s18": 0.6,
+  "s19": 0.8667,
+  "s20": 0.6944,
+  "s21": 0.5556,
+  "s22": 1,
+  "s23": 0.6667,
+  "s24": 0.7778,
+  "s25": 0.7778,
+  "s26": 0.6333,
+  "s27": 0.6111,
+  "s28": 0.6667,
+  "s29": 0.2917,
+  "s30": 0.8611,
+  "s31": 0.6667,
+  "s32": 0.9259,
+  "s33": 0.4583,
+  "s34": 0.6389,
+  "s35": 0.7222,
+  "s36": 0.3333,
+  "s37": 0.5185,
+  "s38": 0.9167,
+  "s39": 0.35,
+  "s40": 0.7,
+  "s41": 0.7333,
+  "s42": 1,
+  "s43": 0.6667,
+  "s44": 0.4167,
+  "s45": 0.5417,
+  "s46": 0.9722,
+  "s47": 0.7778,
+  "s48": 0.6944,
+  "s49": 0.4583,
+  "s50": 0.4333,
+  "s51": 0.7667,
+  "s52": 0.7667,
+  "s53": 0.5278,
+  "s54": 1,
+  "s55": 0.6296,
+  "s56": 0.7222,
+  "s57": 0.75,
+  "s58": 0.4,
+  "s59": 0.5,
+  "s60": 0.5833,
+  "s61": 0.8333,
+  "s62": 1,
+  "s63": 0.5833,
+  "s64": 0.75,
+  "s65": 0.5167,
+  "s66": 0.8333,
+  "s67": 0.8333,
+  "s68": 0.5417,
+  "s69": 0.4667,
+  "s70": 0.5417,
+  "s71": 0.7778,
+  "s72": 0.6667,
+  "s73": 0.6667,
+  "s74": 0.5417,
+  "s75": 0.8889,
+  "s76": 0.7407,
+  "s77": 0.5833,
+  "s78": 0.5833,
+  "s79": 0.9,
+  "s80": 0.8056,
+  "s81": 0.8667,
+  "s82": 0.55,
+  "s83": 0.5417,
+  "s84": 0.75,
+  "s85": 0.85,
+  "s86": 0.6667,
+  "s87": 0.75,
+  "s88": 0.8333,
+  "s89": 0.9444,
+  "s90": 0.5417,
+  "s91": 0.8333,
+  "s92": 0.6167,
+  "x1": 0.6,
+  "x2": 1,
+  "x3": 0.0667
+ },
+ "forecasts": {
+  "incline-push-up": null,
+  "push-up": null,
+  "diamond-push-up": null,
+  "archer-push-up": {
+   "date": "2027-01-13",
+   "perWeek": 11
+  },
+  "one-arm-push-up": null,
+  "support-hold": null,
+  "dip": {
+   "date": "2027-01-17",
+   "perWeek": 4.8
+  },
+  "ring-dip": null,
+  "pike-push-up": {
+   "date": "2027-01-03",
+   "perWeek": 5.6
+  },
+  "elevated-pike-push-up": null,
+  "wall-handstand-hold": null,
+  "wall-handstand-push-up": null,
+  "dead-hang": null,
+  "scapular-pull-up": null,
+  "inverted-row": null,
+  "negative-pull-up": null,
+  "chin-up": {
+   "date": "2027-01-17",
+   "perWeek": 7.1
+  },
+  "pull-up": null,
+  "chest-to-bar-pull-up": null,
+  "archer-pull-up": null,
+  "muscle-up": null,
+  "tuck-front-lever": {
+   "date": "2027-01-23",
+   "perWeek": 7.8
+  },
+  "advanced-tuck-front-lever": null,
+  "straddle-front-lever": null,
+  "squat": null,
+  "split-squat": null,
+  "bulgarian-split-squat": {
+   "date": "2026-12-30",
+   "perWeek": 5.6
+  },
+  "shrimp-squat": null,
+  "cossack-squat": null,
+  "pistol-squat": null,
+  "single-leg-calf-raise": {
+   "date": "2027-01-15",
+   "perWeek": 4.4
+  },
+  "glute-bridge": null,
+  "single-leg-bridge": null,
+  "sliding-leg-curl": {
+   "date": "2026-12-26",
+   "perWeek": 7.3
+  },
+  "nordic-negative": null,
+  "nordic-curl": null,
+  "plank": null,
+  "hollow-hold": null,
+  "side-plank": {
+   "date": "2027-01-07",
+   "perWeek": 8.2
+  },
+  "ab-wheel": null,
+  "dragon-flag-negative": null,
+  "lying-leg-raise": null,
+  "hanging-knee-raise": {
+   "date": "2027-01-04",
+   "perWeek": 11.5
+  },
+  "hanging-leg-raise": null,
+  "toes-to-bar": null,
+  "tuck-l-sit": {
+   "date": "2027-01-24",
+   "perWeek": 8.8
+  },
+  "l-sit": null
+ },
+ "weeks": [
+  {
+   "week": "2026-11-02",
+   "push": 12,
+   "pull": 6,
+   "legs": 6,
+   "core": 6,
+   "sessions": 4
+  },
+  {
+   "week": "2026-11-09",
+   "push": 15,
+   "pull": 6,
+   "legs": 9,
+   "core": 3,
+   "sessions": 4
+  },
+  {
+   "week": "2026-11-16",
+   "push": 12,
+   "pull": 6,
+   "legs": 6,
+   "core": 3,
+   "sessions": 3
+  },
+  {
+   "week": "2026-11-23",
+   "push": 15,
+   "pull": 9,
+   "legs": 9,
+   "core": 9,
+   "sessions": 4
+  },
+  {
+   "week": "2026-11-30",
+   "push": 12,
+   "pull": 12,
+   "legs": 6,
+   "core": 6,
+   "sessions": 4
+  },
+  {
+   "week": "2026-12-07",
+   "push": 12,
+   "pull": 12,
+   "legs": 9,
+   "core": 9,
+   "sessions": 4
+  },
+  {
+   "week": "2026-12-14",
+   "push": 15,
+   "pull": 12,
+   "legs": 6,
+   "core": 12,
+   "sessions": 4
+  },
+  {
+   "week": "2026-12-21",
+   "push": 6,
+   "pull": 6,
+   "legs": 13,
+   "core": 7,
+   "sessions": 5
+  }
+ ],
+ "records": [
+  {
+   "skill": "diamond-push-up",
+   "set": 13,
+   "setDate": "2026-12-10",
+   "total": 37,
+   "totalDate": "2026-12-10",
+   "sessions": 10,
+   "last": "2026-12-10"
+  },
+  {
+   "skill": "archer-push-up",
+   "set": 6,
+   "setDate": "2026-12-22",
+   "total": 16,
+   "totalDate": "2026-12-22",
+   "sessions": 3,
+   "last": "2026-12-22"
+  },
+  {
+   "skill": "dip",
+   "set": 11,
+   "setDate": "2026-12-22",
+   "total": 30,
+   "totalDate": "2026-12-22",
+   "sessions": 13,
+   "last": "2026-12-22"
+  },
+  {
+   "skill": "pike-push-up",
+   "set": 9,
+   "setDate": "2026-12-12",
+   "total": 26,
+   "totalDate": "2026-12-19",
+   "sessions": 7,
+   "last": "2026-12-19"
+  },
+  {
+   "skill": "negative-pull-up",
+   "set": 5,
+   "setDate": "2026-11-14",
+   "total": 15,
+   "totalDate": "2026-11-17",
+   "sessions": 5,
+   "last": "2026-11-17"
+  },
+  {
+   "skill": "chin-up",
+   "set": 7,
+   "setDate": "2026-12-22",
+   "total": 18,
+   "totalDate": "2026-12-22",
+   "sessions": 5,
+   "last": "2026-12-22"
+  },
+  {
+   "skill": "pull-up",
+   "set": 5,
+   "setDate": "2026-12-08",
+   "total": 13,
+   "totalDate": "2026-12-12",
+   "sessions": 9,
+   "last": "2026-12-24"
+  },
+  {
+   "skill": "tuck-front-lever",
+   "set": 13,
+   "setDate": "2026-12-17",
+   "total": 35,
+   "totalDate": "2026-12-17",
+   "sessions": 4,
+   "last": "2026-12-17"
+  },
+  {
+   "skill": "squat",
+   "set": 25,
+   "setDate": "2026-12-26",
+   "total": 45,
+   "totalDate": "2026-12-26",
+   "sessions": 1,
+   "last": "2026-12-26"
+  },
+  {
+   "skill": "bulgarian-split-squat",
+   "set": 12,
+   "setDate": "2026-12-22",
+   "total": 34,
+   "totalDate": "2026-12-22",
+   "sessions": 8,
+   "last": "2026-12-22"
+  },
+  {
+   "skill": "single-leg-calf-raise",
+   "set": 18,
+   "setDate": "2026-12-21",
+   "total": 51,
+   "totalDate": "2026-12-21",
+   "sessions": 4,
+   "last": "2026-12-21"
+  },
+  {
+   "skill": "glute-bridge",
+   "set": 20,
+   "setDate": "2026-12-27",
+   "total": 74,
+   "totalDate": "2026-12-27",
+   "sessions": 1,
+   "last": "2026-12-27"
+  },
+  {
+   "skill": "sliding-leg-curl",
+   "set": 10,
+   "setDate": "2026-12-17",
+   "total": 27,
+   "totalDate": "2026-12-17",
+   "sessions": 7,
+   "last": "2026-12-17"
+  },
+  {
+   "skill": "hollow-hold",
+   "set": 48,
+   "setDate": "2026-11-28",
+   "total": 138,
+   "totalDate": "2026-11-28",
+   "sessions": 6,
+   "last": "2026-11-28"
+  },
+  {
+   "skill": "side-plank",
+   "set": 35,
+   "setDate": "2026-12-15",
+   "total": 100,
+   "totalDate": "2026-12-15",
+   "sessions": 3,
+   "last": "2026-12-15"
+  },
+  {
+   "skill": "hanging-knee-raise",
+   "set": 11,
+   "setDate": "2026-12-24",
+   "total": 30,
+   "totalDate": "2026-12-24",
+   "sessions": 5,
+   "last": "2026-12-24"
+  },
+  {
+   "skill": "tuck-l-sit",
+   "set": 14,
+   "setDate": "2026-12-24",
+   "total": 37,
+   "totalDate": "2026-12-24",
+   "sessions": 4,
+   "last": "2026-12-24"
+  },
+  {
+   "skill": "l-sit",
+   "set": 3,
+   "setDate": "2026-12-27",
+   "total": 3,
+   "totalDate": "2026-12-27",
+   "sessions": 1,
+   "last": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Calisthenics Progression Lab",
+    "slug": "calisthenics-progress-lab",
+    "version": "1.0.0",
+    "description": "Calisthenics progression planner: 47 push, pull, legs and core skills with clear standards, next-session targets, rest timer, records, charts and JSON or CSV export. Made by Farbod Yekta.",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f4f5f2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clayfolks.calisthenicsprogresslab"
+    },
+    "android": {
+      "package": "com.clayfolks.calisthenicsprogresslab",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1b211c"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}

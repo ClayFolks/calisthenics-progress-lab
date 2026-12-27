@@ -1,0 +1,23 @@
+{
+  "name": "calisthenics-progress-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calisthenics progression planner: 47 push, pull, legs and core skills with clear standards, next-session targets, rest timer, records, charts and JSON or CSV export.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://clayfolks.github.io/calisthenics-progress-lab/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ClayFolks/calisthenics-progress-lab.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node api/server.js",
+    "sync": "node scripts/sync-data.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "vectors": "node scripts/make-vectors.mjs",
+    "test:python": "python3 -m unittest discover -s tests"
+  }
+}

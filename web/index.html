@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Made by Farbod Yekta. -->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calisthenics Progression Lab: skill map, session planner and training log</title>
+<meta name="description" content="Bodyweight strength planner with 47 push, pull, legs and core progressions, clear standards, next-session targets, a rest timer, records, charts and JSON or CSV export.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<script>try { var t = localStorage.getItem("cpl.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="icons/icon.svg" alt="" width="28" height="28"><span>Calisthenics Progression Lab</span></div>
+  <nav class="tabs" role="tablist" aria-label="Views" id="tabs"></nav>
+  <div class="top-actions">
+    <button type="button" class="btn quiet" id="helpBtn">Shortcuts</button>
+    <button type="button" class="btn quiet" id="themeBtn">Dark theme</button>
+    <span id="pro-slot"></span>
+  </div>
+</header>
+<div class="notice" id="notice" hidden><span>You are looking at a sample training log.</span><button type="button" class="btn" data-act="own">Start my own log</button></div>
+<div class="shell">
+  <aside class="side">
+    <section><h2>Tracks</h2><div id="tracks"></div></section>
+    <section class="timer" aria-label="Timer">
+      <div class="seg" role="group" aria-label="Timer mode" id="timerMode"></div>
+      <div class="clock" id="clock" role="timer">1:30</div>
+      <div class="track-bar" id="clockBar"><i></i></div>
+      <div class="presets" id="presets"></div>
+      <div class="line"><button type="button" class="btn primary" id="timerGo">Start</button><button type="button" class="btn" id="timerReset">Reset</button></div>
+      <label class="check"><input type="checkbox" id="sound" checked>Sound when rest ends</label>
+    </section>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+  <aside class="detail" id="detail" aria-label="Skill details"></aside>
+</div>
+<footer class="foot"><span>Your log stays in this browser</span><span>General training information, not medical advice</span><span class="grow"></span><span>Copyright (c) 2026 ClayFolks</span></footer>
+<dialog id="help">
+  <h2>Keyboard shortcuts</h2>
+  <dl>
+    <dt><kbd>1</kbd> to <kbd>4</kbd></dt><dd>Switch view</dd>
+    <dt><kbd>L</kbd></dt><dd>Log sets for the selected skill</dd>
+    <dt><kbd>Space</kbd></dt><dd>Start or pause the timer</dd>
+    <dt><kbd>R</kbd></dt><dd>Reset the timer</dd>
+    <dt><kbd>[</kbd> <kbd>]</kbd></dt><dd>Previous or next skill</dd>
+    <dt><kbd>?</kbd></dt><dd>Open this list</dd>
+  </dl>
+  <form method="dialog"><button class="btn primary">Close</button></form>
+</dialog>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="license-core.js"></script>
+<script src="pro-gate.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
